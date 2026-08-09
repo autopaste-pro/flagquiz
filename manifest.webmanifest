@@ -1,6 +1,6 @@
 {
-  "name": "世界の国旗クイズ",
-  "short_name": "国旗クイズ",
+  "name": "世界の国クイズ",
+  "short_name": "国クイズ",
   "lang": "ja",
   "start_url": "./index.html",
   "scope": "./",
@@ -8,7 +8,7 @@
   "orientation": "portrait",
   "background_color": "#0d1117",
   "theme_color": "#0d1117",
-  "description": "153か国の国旗を4択で当てるクイズ。ヒントは経済・観光・雑学、正解した国は制覇マップに記録されます。",
+  "description": "153か国の国旗モードと推理モードをアイコン1つで行き来できるランチャー。制覇マップは2つのモードで共有されます。",
   "icons": [
     {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
     {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
